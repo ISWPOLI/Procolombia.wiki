@@ -1,1 +1,3 @@
+SEOCOLOMBIA
+
 SEOColombia Implementa una solución que permite optimizar, estandarizar, hacer seguimiento y garantizar la trazabilidad de la participación de los usuarios a los seminarios que realiza PROCOLOMBIA de forma presencial o virtual en las diferentes regiones del país, incluyendo el registro, confirmación de asistencia, evaluación de la calidad, registro del pago para algunos de los seminarios y lleva a cabo el relacionamiento con el CRM. Lo anterior con el objeto de facilitar el acceso a los datos tanto para los participantes como para las áreas y así contribuir al cumplimento de los objetivos estratégicos de la entidad
